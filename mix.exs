@@ -1,14 +1,14 @@
-defmodule ITKHealthCheckex.MixProject do
+defmodule DKHealthCheckex.MixProject do
   use Mix.Project
 
-  @project_url "https://github.com/inside-track/itk_health_checkex"
-  @version "1.0.1"
+  @project_url "https://github.com/jackpocket/dk_health_checkex"
+  @version "1.1.0"
 
   def project do
     [
-      app: :itk_health_checkex,
+      app: :dk_health_checkex,
       version: @version,
-      elixir: "~> 1.8",
+      elixir: "~> 1.15",
       description: description(),
       source_url: @project_url,
       homepage_url: @project_url,
@@ -35,7 +35,7 @@ defmodule ITKHealthCheckex.MixProject do
     [
       {:plug, "~> 1.0"},
       {:jason, "~> 1.0"},
-      {:ex_doc, "~> 0.21", only: :dev, runtime: false},
+      {:ex_doc, "~> 0.39", only: :dev, runtime: false},
       {:credo, git: "https://github.com/rrrene/credo.git", only: [:dev, :test]},
       {:dialyxir, "~> 0.5", only: :dev, runtime: false}
     ]
@@ -45,7 +45,7 @@ defmodule ITKHealthCheckex.MixProject do
 
   defp package do
     [
-      maintainers: ["Ramy Tamer", "Islam Hamdi"],
+      maintainers: ["Draftkings"],
       files: ~w(lib config test .formatter.exs mix.exs README*),
       licenses: ["MIT"],
       links: %{
